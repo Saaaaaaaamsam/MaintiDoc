@@ -1,0 +1,26 @@
+[
+  {
+    "modality": "image",
+    "source": "attention_is_all_you_need.pdf",
+    "page": 3,
+    "image_name": "page_03_img_01.png",
+    "image_path": "data/extracted_images/page_03_img_01.png",
+    "caption": "a block diagram with the block and block"
+  },
+  {
+    "modality": "image",
+    "source": "attention_is_all_you_need.pdf",
+    "page": 4,
+    "image_name": "page_04_img_01.png",
+    "image_path": "data/extracted_images/page_04_img_01.png",
+    "caption": "a diagram of the same product"
+  },
+  {
+    "modality": "image",
+    "source": "attention_is_all_you_need.pdf",
+    "page": 4,
+    "image_name": "page_04_img_02.png",
+    "image_path": "data/extracted_images/page_04_img_02.png",
+    "caption": "a diagram of the same algorithm"
+  }
+]
