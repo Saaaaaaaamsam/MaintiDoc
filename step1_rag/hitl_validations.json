@@ -14,5 +14,21 @@
       "data/extracted_images/page_04_img_02.png"
     ],
     "final_answer": "Question : How does Multi-Head Attention work and which figure illustrates it?\nPages consultées : [2, 4, 5]\nÉléments clés extraits :\n- [Page 4 | text | score=0.8155] Multi-head attention allows the model to jointly attend to information from different representation subspaces at different positions. With a single attention head, averaging inhibits this. 4To illustrate why the dot products get large, assume that the compone...\n- [Page 4 | text | score=0.7742] Scaled Dot-Product Attention Multi-Head Attention Figure 2: (left) Scaled Dot-Product Attention. (right) Multi-Head Attention consists of several attention layers running in parallel. query with all keys, divide each by √dk, and apply a softmax function to obt...\n- [Page 5 | text | score=0.7584] MultiHead(Q, K, V ) = Concat(head1, ..., headh)W O where headi = Attention(QW Q i , KW K i , V W V i ) Where the projections are parameter matrices W Q i ∈Rdmodel×dk, W K i ∈Rdmodel×dk, W V i ∈Rdmodel×dv and W O ∈Rhdv×dmodel. In this work we employ h = 8 paral...\n- [Page 2 | text | score=0.6817] Self-attention, sometimes called intra-attention is an attention mechanism relating different positions of a single sequence in order to compute a representation of the sequence. Self-attention has been used successfully in a variety of tasks including reading..."
+  },
+  {
+    "timestamp": "2026-12-04T13:24:28.350570+00:00",
+    "question": "How does Multi-Head Attention work and which figure illustrates it?",
+    "decision": "APPROVE",
+    "reviewer_note": "Pages 3-5 et schémas associés vérifiés pour le test initial.",
+    "citations_pages": [
+      2,
+      4,
+      5
+    ],
+    "associated_images": [
+      "data/extracted_images/page_04_img_01.png",
+      "data/extracted_images/page_04_img_02.png"
+    ],
+    "final_answer": "Question : How does Multi-Head Attention work and which figure illustrates it?\nPages consultées : [2, 4, 5]\nÉléments clés extraits :\n- [Page 4 | text | score=0.8155] Multi-head attention allows the model to jointly attend to information from different representation subspaces at different positions. With a single attention head, averaging inhibits this. 4To illustrate why the dot products get large, assume that the compone...\n- [Page 4 | text | score=0.7742] Scaled Dot-Product Attention Multi-Head Attention Figure 2: (left) Scaled Dot-Product Attention. (right) Multi-Head Attention consists of several attention layers running in parallel. query with all keys, divide each by √dk, and apply a softmax function to obt...\n- [Page 5 | text | score=0.7584] MultiHead(Q, K, V ) = Concat(head1, ..., headh)W O where headi = Attention(QW Q i , KW K i , V W V i ) Where the projections are parameter matrices W Q i ∈Rdmodel×dk, W K i ∈Rdmodel×dk, W V i ∈Rdmodel×dv and W O ∈Rhdv×dmodel. In this work we employ h = 8 paral...\n- [Page 2 | text | score=0.6817] Self-attention, sometimes called intra-attention is an attention mechanism relating different positions of a single sequence in order to compute a representation of the sequence. Self-attention has been used successfully in a variety of tasks including reading..."
   }
 ]
